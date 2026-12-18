@@ -1,0 +1,22 @@
+services:
+  dashboard:
+    build: .
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      INVENTORY_DB: /inventory/inventory.db
+    volumes:
+      - inventory:/inventory
+  worker:
+    build: .
+    restart: unless-stopped
+    command: ["npm", "run", "worker"]
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      INVENTORY_DB: /inventory/inventory.db
+    volumes:
+      - inventory:/inventory
+volumes:
+  inventory:

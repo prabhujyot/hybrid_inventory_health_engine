@@ -1,0 +1,24 @@
+{
+  "name": "hybrid_inventory_health_engine",
+  "version": "1.0.0",
+  "description": "Project Specification: Hybrid Smart Inventory Health Engine (Next Js, CSR)",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "dev": "node scripts/dev.js",
+    "build": "next build",
+    "start": "next start",
+    "worker": "node scripts/worker.js",
+    "telegram:setup": "node scripts/telegram-setup.js",
+    "dev:web": "next dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
